@@ -13,3 +13,7 @@ logging.basicConfig(level=logging.INFO)
 @app.before_request
 def log_request_info():
     logging.info("Ada request masuk")
+
+@app.route("/ping")
+def ping():
+    return "pong"
